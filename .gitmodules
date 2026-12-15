@@ -7,3 +7,6 @@
 [submodule "dsh-connect-qoder"]
 	path = dsh-connect-qoder
 	url = https://github.com/dingminhua/dsh-connect-qoder.git
+[submodule "dsh-doubao-dock"]
+	path = dsh-doubao-dock
+	url = https://github.com/Jensen0925/dsh-doubao-dock.git

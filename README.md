@@ -5,6 +5,7 @@ DeepSeek Harness (DSH) plugins collection, as git submodules:
 - [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) — WorkBuddy
 - [dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) — TRAE
 - [dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder) — Qoder
+- [dsh-doubao-dock](https://github.com/Jensen0925/dsh-doubao-dock) — 豆包工作
 
 Clone with submodules:
 
