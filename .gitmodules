@@ -1,0 +1,9 @@
+[submodule "dsh-connect-workbuddy"]
+	path = dsh-connect-workbuddy
+	url = https://github.com/dingminhua/dsh-connect-workbuddy.git
+[submodule "dsh-connect-trae"]
+	path = dsh-connect-trae
+	url = https://github.com/dingminhua/dsh-connect-trae.git
+[submodule "dsh-connect-qoder"]
+	path = dsh-connect-qoder
+	url = https://github.com/dingminhua/dsh-connect-qoder.git
