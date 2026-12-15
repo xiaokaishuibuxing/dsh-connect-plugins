@@ -12,9 +12,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git submodule add https://github.com/dingminhua/dsh-connect-workbuddy.git dsh-connect-workbuddy
-          git submodule add https://github.com/dingminhua/dsh-connect-trae.git dsh-connect-trae
-          git submodule add https://github.com/dingminhua/dsh-connect-qoder.git dsh-connect-qoder
+          [ -d dsh-connect-workbuddy ] || git submodule add https://github.com/dingminhua/dsh-connect-workbuddy.git dsh-connect-workbuddy
+          [ -d dsh-connect-trae ] || git submodule add https://github.com/dingminhua/dsh-connect-trae.git dsh-connect-trae
+          [ -d dsh-connect-qoder ] || git submodule add https://github.com/dingminhua/dsh-connect-qoder.git dsh-connect-qoder
+          [ -d dsh-doubao-dock ] || git submodule add https://github.com/Jensen0925/dsh-doubao-dock.git dsh-doubao-dock
           cat > README.md <<'EOF'
           # dsh-connect-plugins
 
@@ -23,6 +24,7 @@ jobs:
           - [dsh-connect-workbuddy](https://github.com/dingminhua/dsh-connect-workbuddy) — WorkBuddy
           - [dsh-connect-trae](https://github.com/dingminhua/dsh-connect-trae) — TRAE
           - [dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder) — Qoder
+          - [dsh-doubao-dock](https://github.com/Jensen0925/dsh-doubao-dock) — 豆包工作
 
           Clone with submodules:
 
@@ -37,5 +39,5 @@ jobs:
           ```
           EOF
           git add -A
-          git commit -m "Add WorkBuddy, TRAE, Qoder plugins as submodules"
+          git diff --cached --quiet || git commit -m "Add Doubao Work plugin as submodule"
           git push
